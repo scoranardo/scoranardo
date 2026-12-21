@@ -1,3 +1,8 @@
+### **Hello everyone, I'm Leonardo, you are welcome to my profile.**
+
+*Stay curious, stay life!*
+
+
 ### 📊 Most Used Languages
 
 <p align="center">
